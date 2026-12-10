@@ -60,4 +60,4 @@ perform OCR, or provide medical advice.
 - Rupam Agrawal
 - Rahul Hadap
 - Aryan Jadhav
-- Vaishnavi Jadahv
+- Vaishnavi Jadhav
